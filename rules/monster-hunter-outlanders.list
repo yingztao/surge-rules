@@ -1,0 +1,21 @@
+# Monster Hunter Outlanders (怪物猎人：旅人) - 美服/国际服 (iOS)
+# Surge 外部规则集，搭配 RULE-SET 使用
+
+# 游戏本体（目录服、硅谷世界服、热更、图片、长连接网关）
+DOMAIN-SUFFIX,monsterhunteroutlanders.com
+DOMAIN,broker-ws-prod-monha-sg.vasdgame.com
+DOMAIN,atm-broker-ws-prod-monha-sg.vasdgame.com
+DOMAIN,download.899611748-1-1.dmpplat.com
+
+# 账号登录与美服语音（Level Infinite / GCloud）
+DOMAIN-SUFFIX,intlgame.com
+DOMAIN-SUFFIX,gcloudcs.com
+
+# 游戏辅助与风控组件
+DOMAIN,conf.mnacontrol.com
+DOMAIN,glcs.listdl.com
+DOMAIN-SUFFIX,singaporepaya.com
+
+# 实测抓到的直连 UDP 节点（端口 18001，腾讯云海外节点）
+IP-CIDR,43.166.150.66/32,no-resolve
+IP-CIDR,43.159.187.213/32,no-resolve
